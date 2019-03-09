@@ -3,3 +3,6 @@
 
 # [Rafis](https://drive.google.com/file/d/1mkhsuHYDbPQ1DUHbgOokx9D4yOERbT-B/view?usp=sharing) 
 ![](https://i.imgur.com/WJr3rII.jpg)
+
+# [Mizaru](https://drive.google.com/file/d/1ZSemG0rFP515pMtHL6FCJ1k1EBFaH2B9/view?usp=sharing) 
+![](https://i.imgur.com/78Fs737.jpg)
