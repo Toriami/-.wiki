@@ -10,5 +10,8 @@
 # [Ryuk](https://drive.google.com/file/d/1CjM3XfIJ-xzsOQ40ZOCCp6SSHZC2_mJ3/view?usp=sharing) 
 ![](https://i.imgur.com/EpoDcEn.jpg)
 
+# [Okinamo](https://drive.google.com/file/d/1WEzHeIz5j_vFA6Nk55Ondr6sqP2Qj-xN/view?usp=sharing) 
+![](https://i.imgur.com/5kyp8MB.jpg)
+
 
 
