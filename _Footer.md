@@ -19,6 +19,9 @@
 # [Azerite](https://drive.google.com/file/d/1zqdx8oMVhUQMO1fr5WqD86ZLLkRPjsyV/view?usp=sharing) 
 ![](https://i.imgur.com/syrHMFa.jpg)
 
+# [Fieryrage](https://drive.google.com/file/d/1klkUi7myTArbTKAXav2FCG1PPmA-YiUs/view?usp=sharing) 
+![](https://i.imgur.com/z0zuHKu.jpg)
+
 
 
 
