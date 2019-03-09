@@ -22,6 +22,9 @@
 # [Fieryrage](https://drive.google.com/file/d/1klkUi7myTArbTKAXav2FCG1PPmA-YiUs/view?usp=sharing) 
 ![](https://i.imgur.com/z0zuHKu.jpg)
 
+# [Karthy v4.1](https://drive.google.com/file/d/1KRDa_wWbVFx4gj-lIirX2hJdDb1ckU_6/view?usp=sharing) 
+![](https://i.imgur.com/gqqzkkM.jpg)
+
 
 
 
