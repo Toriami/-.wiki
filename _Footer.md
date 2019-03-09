@@ -6,3 +6,9 @@
 
 # [Mizaru](https://drive.google.com/file/d/1ZSemG0rFP515pMtHL6FCJ1k1EBFaH2B9/view?usp=sharing) 
 ![](https://i.imgur.com/78Fs737.jpg)
+
+# [Ryuk](https://drive.google.com/file/d/1CjM3XfIJ-xzsOQ40ZOCCp6SSHZC2_mJ3/view?usp=sharing) 
+![](https://i.imgur.com/EpoDcEn.jpg)
+
+
+
