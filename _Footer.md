@@ -31,6 +31,9 @@
 # [Elojere](https://drive.google.com/file/d/1MuoQZNKd0nl1304ldVIra963fkvl4Yjn/view?usp=sharing) 
 ![](https://i.imgur.com/Qzmn4eE.jpg)
 
+# [Nathan on osu](https://drive.google.com/file/d/1dQE716ahaiEbNniY4menV-1psMO8CVdS/view?usp=sharing) 
+![](https://i.imgur.com/Rbsszk6.jpg)
+
 
 
 
