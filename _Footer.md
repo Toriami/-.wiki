@@ -40,11 +40,6 @@
 # [MonkoYaong](https://drive.google.com/file/d/1T9k1p5LZY6Tn5jfZ1gp_8MWbp1v-RtCs/view?usp=sharing) 
 ![](https://i.imgur.com/uROpv44.jpg)
 
-# [Сhitanda](https://drive.google.com/file/d/1flQaDyktp1FtVuATMgKwU0ZDK1SOE6Kp/view?usp=sharing) 
-![](https://i.imgur.com/ifkWEhu.jpg)
-
-
-
 
 
 
