@@ -40,6 +40,9 @@
 # [MonkoYaong](https://drive.google.com/file/d/1T9k1p5LZY6Tn5jfZ1gp_8MWbp1v-RtCs/view?usp=sharing) 
 ![](https://i.imgur.com/uROpv44.jpg)
 
+# [AngeLMegumin (Remake)](https://drive.google.com/file/d/1cysqXaaiyD532SASJXBcnzjgXMY9rM5N/view?usp=sharing) 
+![](https://i.imgur.com/hM5AHYi.jpg)
+
 
 
 
