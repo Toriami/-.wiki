@@ -1,5 +1,5 @@
-# [Toriami(main)](https://drive.google.com/file/d/1vYsSf1HQmBYQV0uVn4Av3g4q8ztFVF7v/view?usp=sharing) 
-![](https://i.imgur.com/aOnN6Rr.jpg)
+# [Toriami(main)](https://drive.google.com/file/d/1F0kf94XUBxqN7_l2X1k0bKCf_-ETIuDa/view?usp=sharing) 
+![](https://i.imgur.com/sBGb5NM.jpg)
 
 # [ToriamiHDDT](https://drive.google.com/file/d/1kqckfewUv-0z4WllZ4jbIQGxPyCsAtlE/view?usp=sharing) 
 ![](https://i.imgur.com/P803K0v.jpg)
