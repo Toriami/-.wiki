@@ -19,14 +19,8 @@
 # [Ryuk](https://drive.google.com/file/d/1CjM3XfIJ-xzsOQ40ZOCCp6SSHZC2_mJ3/view?usp=sharing) 
 ![](https://i.imgur.com/EpoDcEn.jpg)
 
-# [Okinamo](https://drive.google.com/file/d/1WEzHeIz5j_vFA6Nk55Ondr6sqP2Qj-xN/view?usp=sharing) 
-![](https://i.imgur.com/5kyp8MB.jpg)
-
 # [Varvalian](https://drive.google.com/file/d/1eE8EpYzQGPdWiwCF8LfC-zwTyydWkDBL/view?usp=sharing) 
 ![](https://i.imgur.com/PyPrFsd.jpg)
-
-# [Azerite](https://drive.google.com/file/d/1zqdx8oMVhUQMO1fr5WqD86ZLLkRPjsyV/view?usp=sharing) 
-![](https://i.imgur.com/syrHMFa.jpg)
 
 # [Fieryrage](https://drive.google.com/file/d/1klkUi7myTArbTKAXav2FCG1PPmA-YiUs/view?usp=sharing) 
 ![](https://i.imgur.com/z0zuHKu.jpg)
