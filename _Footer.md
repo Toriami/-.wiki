@@ -1,9 +1,6 @@
 # [Toriami(main)](https://drive.google.com/file/d/1F0kf94XUBxqN7_l2X1k0bKCf_-ETIuDa/view?usp=sharing) 
 ![](https://i.imgur.com/sBGb5NM.jpg)
 
-# [ToriamiHDDT](https://drive.google.com/file/d/1kqckfewUv-0z4WllZ4jbIQGxPyCsAtlE/view?usp=sharing) 
-![](https://i.imgur.com/P803K0v.jpg)
-
 # [Сhitanda](https://drive.google.com/file/d/17epVDj6BThew0NPNJgvIF2V_4exjr_ZB/view?usp=sharing) 
 ![](https://i.imgur.com/ifkWEhu.jpg)
 
